@@ -1,0 +1,17 @@
+Station,Date,Latitude,Longitude,Water Depth (m),Activities,Seepage
+Site 1-1,16/08/2021,43.01008881,-60.2119166,2350,Survey and Coring,Inactive
+Site 2B-1,18/08/2021,42.20781179,-62.3238209,2740,"Survey, Coring and  Gas sampling",Active
+Site 2B-2,19/08/2021,42.20546173,-62.32704473,2750,Survey and  Coring,Microbial Mats
+Site 2B-3,20/08/2021,42.19873502,-62.31718812,2760,Survey and  Coring,Inactive/empty shells
+Site 2A-1,20/08/2021,42.16269779,-62.3723563,2685,"Survey, Coring and Rock, Gas and Water sampling",Active
+Site 2A-2,21/08/2021,42.15991979,-62.36026101,2730,"Survey, Coring and  Water sampling",Active
+Site 6-1,22/08/2021,42.22971701,-62.44254835,2560,Survey and  Coring,Microbial Mats/Empty shells
+Site 6-2,25/08/2021,42.2283769,-62.43325655,2540,"Survey, Coring and  Water sampling",Inactive
+Site 5-1,26/08/2021,42.30733111,-62.83802943,2240,"Survey, Coring and  Water sampling",Inactive
+Site 7-1,27/08/2021,42.36327553,-62.71084085,2080,Survey and  Coring,Inactive
+Site 3-1,27/08/2021,42.48901674,-62.1286835,2050,Survey and  Coring,Inactive
+Site 10-1,28/08/2021,42.68515622,-61.27714503,2250,Survey,Inactive
+LF-1,,43.568333,-55.618333,,Survey,Biological
+LF-2,,43.57,-55.62,,Survey,Biological
+LF-3,,43.571667,-55.621667,,Survey,Biological
+LF-4,,43.583333,-55.641667,,Survey,Biological
